@@ -1,0 +1,7 @@
+original/
+.env
+*.session
+*.session-journal
+__pycache__/
+.venv/
+*.log
